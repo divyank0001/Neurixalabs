@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neurixa Labs — Build Real. Build Ahead.</title>
+  <meta name="description" content="Neurixa Labs offers industry-focused training in Data Science, Blockchain, Cloud, and Web Development. 20,000+ students trained from Noida, Gaur City."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="logo" onclick="showPage('home')">
+    <span class="logo-n">N</span>eurixa<span class="logo-dot">.</span>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#" class="nav-link active" onclick="showPage('home',this)">Home</a>
+    <a href="#" class="nav-link" onclick="showPage('courses',this)">Courses</a>
+    <a href="#" class="nav-link" onclick="showPage('projects',this)">Projects</a>
+    <a href="#" class="nav-link" onclick="showPage('about',this)">About</a>
+    <a href="#" class="nav-link nav-cta" onclick="showPage('contact',this)">Let's Talk</a>
+  </div>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="page active">
+  <div class="hero-wrap">
+    <div class="hero-eyebrow">Est. 2021 · Noida, Gaur City</div>
+    <h1 class="hero-title">
+      We don't just teach.<br>
+      <em>We build careers.</em>
+    </h1>
+    <p class="hero-sub">From your first line of code to your first job offer — Neurixa Labs walks with you every step. Real instructors. Real projects. Real results.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="showPage('courses',document.querySelectorAll('.nav-link')[1])">Browse Courses</button>
+      <button class="btn-ghost" onclick="showPage('contact',document.querySelectorAll('.nav-link')[4])">Talk to Us →</button>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-item">
+        <span class="stat-num">20,000<sup>+</sup></span>
+        <span class="stat-label">Students Trained</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">18,500<sup>+</sup></span>
+        <span class="stat-label">Placements & Jobs</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">4</span>
+        <span class="stat-label">Core Domains</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">92<sup>%</sup></span>
+        <span class="stat-label">Placement Rate</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="domains-strip">
+    <div class="domain-chip">Data Science & AI</div>
+    <div class="domain-chip">Blockchain</div>
+    <div class="domain-chip">Cloud Computing</div>
+    <div class="domain-chip">Web Development</div>
+    <div class="domain-chip">ML & Deep Learning</div>
+    <div class="domain-chip">DevOps</div>
+  </div>
+
+  <div class="section-wrap">
+    <h2 class="section-heading">Why students choose us</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🧑‍💻</div>
+        <h3>Instructors who actually work</h3>
+        <p>Every trainer at Neurixa is an active industry professional — not just a theorist. You learn what's actually used in the field.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔨</div>
+        <h3>Build before you graduate</h3>
+        <p>Your portfolio is live on GitHub and deployed to the cloud before your course ends. Companies hire what they can see.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>Placement is our responsibility</h3>
+        <p>We don't hand you a certificate and disappear. Our team actively connects you with hiring partners until you land the right role.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📍</div>
+        <h3>Close to home, world-class quality</h3>
+        <p>Based in Noida Gaur City — accessible from across NCR, yet delivering the same quality you'd expect from any top-tier institute.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COURSES ===== -->
+<section id="courses" class="page">
+  <div class="section-wrap">
+    <div class="page-eyebrow">What we teach</div>
+    <h2 class="section-heading">Courses built for the market</h2>
+    <p class="section-sub">Click any course to see the full syllabus, duration, and what you'll walk away with.</p>
+    <div class="courses-grid">
+
+      <div class="course-card" onclick="openModal('course','ds')">
+        <div class="course-num">01</div>
+        <div class="course-icon">📊</div>
+        <span class="course-tag">Most Enrolled</span>
+        <h3>Data Science & Machine Learning</h3>
+        <p>From raw data to production ML models — this is the course that placed 6,000+ students in analytics and data roles.</p>
+        <div class="card-footer"><span>12 Weeks</span><span class="card-link">See Details →</span></div>
+      </div>
+
+      <div class="course-card" onclick="openModal('course','blockchain')">
+        <div class="course-num">02</div>
+        <div class="course-icon">⛓️</div>
+        <span class="course-tag">Emerging Tech</span>
+        <h3>Blockchain Development</h3>
+        <p>Smart contracts, DeFi, NFTs and Web3 apps — learn the technology reshaping finance, supply chains and governance.</p>
+        <div class="card-footer"><span>10 Weeks</span><span class="card-link">See Details →</span></div>
+      </div>
+
+      <div class="course-card" onclick="openModal('course','cloud')">
+        <div class="course-num">03</div>
+        <div class="course-icon">☁️</div>
+        <span class="course-tag">High Demand</span>
+        <h3>Cloud Computing & DevOps</h3>
+        <p>AWS, Azure, Docker, Kubernetes — get certified and job-ready for the cloud roles that companies can't fill fast enough.</p>
+        <div class="card-footer"><span>10 Weeks</span><span class="card-link">See Details →</span></div>
+      </div>
+
+      <div class="course-card" onclick="openModal('course','webdev')">
+        <div class="course-num">04</div>
+        <div class="course-icon">🌐</div>
+        <span class="course-tag">Beginner Friendly</span>
+        <h3>Full Stack Web Development</h3>
+        <p>HTML to React to Node.js — build complete web applications and APIs from scratch, then deploy them live.</p>
+        <div class="card-footer"><span>14 Weeks</span><span class="card-link">See Details →</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="page">
+  <div class="section-wrap">
+    <div class="page-eyebrow">Student work</div>
+    <h2 class="section-heading">Projects that get people hired</h2>
+    <p class="section-sub">Every course ends with a real, deployed project. Here's a sample of what our students build.</p>
+    <div class="projects-grid">
+
+      <div class="proj-card" onclick="openModal('project','resume')">
+        <div class="proj-domain">Data Science</div>
+        <h3>AI Resume Analyzer</h3>
+        <p>NLP-powered resume scoring against job descriptions with improvement suggestions.</p>
+        <div class="proj-stack">Python · FastAPI · React · spaCy</div>
+      </div>
+
+      <div class="proj-card featured" onclick="openModal('project','defi')">
+        <div class="proj-domain">Blockchain</div>
+        <h3>DeFi Lending Protocol</h3>
+        <p>Decentralized lending and borrowing on Ethereum with a React frontend.</p>
+        <div class="proj-stack">Solidity · Hardhat · React · Ethers.js</div>
+      </div>
+
+      <div class="proj-card" onclick="openModal('project','cloudinfra')">
+        <div class="proj-domain">Cloud</div>
+        <h3>Auto-Scaling Cloud Infrastructure</h3>
+        <p>Fully automated AWS infrastructure with Terraform, CI/CD, and monitoring.</p>
+        <div class="proj-stack">AWS · Terraform · Docker · GitHub Actions</div>
+      </div>
+
+      <div class="proj-card" onclick="openModal('project','saas')">
+        <div class="proj-domain">Web Dev</div>
+        <h3>SaaS Analytics Dashboard</h3>
+        <p>Multi-tenant dashboard with real-time charts, user management and billing.</p>
+        <div class="proj-stack">Next.js · Supabase · Stripe · Recharts</div>
+      </div>
+
+      <div class="proj-card" onclick="openModal('project','churn')">
+        <div class="proj-domain">Data Science</div>
+        <h3>Customer Churn Predictor</h3>
+        <p>End-to-end ML pipeline with drift detection, retraining and API deployment.</p>
+        <div class="proj-stack">Python · XGBoost · MLflow · FastAPI</div>
+      </div>
+
+      <div class="proj-card" onclick="openModal('project','nft')">
+        <div class="proj-domain">Blockchain</div>
+        <h3>NFT Marketplace</h3>
+        <p>Mint, list, buy and sell NFTs with wallet connect and IPFS media storage.</p>
+        <div class="proj-stack">Solidity · IPFS · Next.js · Metamask</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="page">
+  <div class="section-wrap">
+    <div class="page-eyebrow">Our story</div>
+    <h2 class="section-heading">Started in Noida. <br>Teaching the world.</h2>
+    <div class="about-intro">
+      <p>Neurixa Labs was started with a simple frustration: great tech talent was everywhere in India, but access to quality, practical training wasn't. Too many courses were overpriced, outdated, or just not honest about what industry actually needs.</p>
+      <p>So we built what we wished existed. Courses that teach you the way a senior colleague would — with context, real examples, and the freedom to ask dumb questions.</p>
+    </div>
+
+    <div class="team-section">
+      <h3 class="team-heading">The people behind it</h3>
+      <div class="team-grid">
+        <div class="team-card" onclick="openModal('team','founder')">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background:#1a1a2e;color:#a78bfa;border:2px solid #a78bfa33">DC</div>
+          </div>
+          <div class="team-info">
+            <h4>Divyank Chauhan</h4>
+            <span class="team-role">Founder & CEO</span>
+            <p>The mind that built Neurixa from scratch. Divyank spent years in the industry before deciding the education system needed fixing.</p>
+          </div>
+        </div>
+
+        <div class="team-card" onclick="openModal('team','cto')">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background:#0d1f2d;color:#38bdf8;border:2px solid #38bdf833">PS</div>
+          </div>
+          <div class="team-info">
+            <h4>Priya Sharma</h4>
+            <span class="team-role">Head of Curriculum</span>
+            <p>Designs every course with one question: will this actually get someone hired? Ex-engineer turned educator with deep industry ties.</p>
+          </div>
+        </div>
+
+        <div class="team-card" onclick="openModal('team','trainer')">
+          <div class="avatar-wrap">
+            <div class="avatar" style="background:#0d2618;color:#34d399;border:2px solid #34d39933">RV</div>
+          </div>
+          <div class="team-info">
+            <h4>Rahul Verma</h4>
+            <span class="team-role">Lead Trainer — Data Science</span>
+            <p>Kaggle Grandmaster. Makes complex ML feel obvious. Students consistently say his sessions are the best learning they've ever had.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="page">
+  <div class="section-wrap">
+    <div class="page-eyebrow">Get in touch</div>
+    <h2 class="section-heading">We reply fast. <br>Promise.</h2>
+    <div class="contact-wrap">
+      <div class="contact-form-wrap">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Rahul Sharma" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="rahul@gmail.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>What are you interested in?</label>
+            <select>
+              <option>Data Science & ML</option>
+              <option>Blockchain Development</option>
+              <option>Cloud & DevOps</option>
+              <option>Web Development</option>
+              <option>Just exploring</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea rows="4" placeholder="Tell us a little about yourself and what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h3>Got it! We'll be in touch soon.</h3>
+          <p>Our team usually replies within a few hours.</p>
+        </div>
+      </div>
+
+      <div class="contact-info-wrap">
+        <div class="info-block">
+          <div class="info-label">📍 Visit Us</div>
+          <div class="info-value">Noida, Gaur City<br>Uttar Pradesh, India</div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">📞 Call or WhatsApp</div>
+          <div class="info-value">
+            <a href="tel:+919457842721">+91 94578 42721</a>
+            <a href="https://wa.me/919457842721" target="_blank" class="whatsapp-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">📧 Email</div>
+          <div class="info-value"><a href="mailto:hello@neurixalabs.com">hello@neurixalabs.com</a></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">⏰ Hours</div>
+          <div class="info-value">Monday – Saturday<br>9:00 AM to 8:00 PM IST</div>
+        </div>
+        <div class="contact-note">
+          "We started this because we genuinely care about where you end up. So don't hesitate — reach out with any question, big or small."
+          <span class="note-sig">— Divyank Chauhan, Founder</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-n">N</span>eurixa<span class="logo-dot">.</span>
+    </div>
+    <p class="footer-tagline">Building careers from Noida to everywhere.</p>
+    <div class="footer-links">
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('courses')">Courses</a>
+      <a href="#" onclick="showPage('about')">About</a>
+      <a href="#" onclick="showPage('contact')">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Neurixa Labs. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" onclick="closeModalOutside(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
